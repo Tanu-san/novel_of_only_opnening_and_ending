@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f3efe6;
+  --paper-alt: #e7e0d2;
+  --card: #fcfaf5;
+  --ink: #111111;
+  --ink-muted: #524e47;
+  --vermilion: #d6361f;
+  --cobalt: #1736a8;
+  --ochre: #e0ad1a;
+  --font-serif-jp: "Shippori Mincho", "YuMincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  --font-sans-jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  --font-mono-tech: "Space Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: clip;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans-jp);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-image:
+    linear-gradient(to right, rgba(17, 17, 17, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 17, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.font-literary {
+  font-family: var(--font-serif-jp);
+}
+
+.font-tech {
+  font-family: var(--font-mono-tech);
+}
+
+.decon-shadow {
+  box-shadow: 5px 5px 0 0 var(--ink);
+}
+
+.decon-shadow-red {
+  box-shadow: 5px 5px 0 0 var(--vermilion);
+}
+
+.decon-shadow-blue {
+  box-shadow: 4px 4px 0 0 var(--cobalt);
+}
+
+.decon-clip {
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
+}
+
+.decon-clip-reverse {
+  clip-path: polygon(16px 0, 100% 0, 100% 100%, 0 100%, 0 16px);
+}
+
+.void-hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(17, 17, 17, 0.08),
+    rgba(17, 17, 17, 0.08) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+}
+
+.void-hatch-strong {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(214, 54, 31, 0.14),
+    rgba(214, 54, 31, 0.14) 5px,
+    rgba(17, 17, 17, 0.04) 5px,
+    rgba(17, 17, 17, 0.04) 10px
+  );
+}
+
+.break-anywhere {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
